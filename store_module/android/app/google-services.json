@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "703295462183",
+    "project_id": "mechinetestspinecodes-59291",
+    "storage_bucket": "mechinetestspinecodes-59291.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:703295462183:android:24ea412fe1a1c6081fa702",
+        "android_client_info": {
+          "package_name": "com.example.shop_module"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAGUVTEvZ725UfxF9VHJmzsBYE-YT8QEE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:703295462183:android:e66b51bd78f4339f1fa702",
+        "android_client_info": {
+          "package_name": "com.example.store_module"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAGUVTEvZ725UfxF9VHJmzsBYE-YT8QEE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:703295462183:android:cdcc1d54f9f671b11fa702",
+        "android_client_info": {
+          "package_name": "com.spinecodes.vegetable_ordering"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAGUVTEvZ725UfxF9VHJmzsBYE-YT8QEE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
